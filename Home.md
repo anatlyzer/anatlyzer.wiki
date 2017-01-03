@@ -1,5 +1,5 @@
 Welcome to the anATLyzer wiki!
 
-* [Building anATLyzer from the sources](building_anatlyzer_from_sources)
+* [Building anATLyzer from the sources](Building-from-sources)
 * Implementing new quick fixes
 * Creating new analysis
