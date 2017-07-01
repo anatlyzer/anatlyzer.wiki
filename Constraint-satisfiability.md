@@ -8,7 +8,7 @@ meta-model.
 
 For instance, the following image shows the dialog used to write constraints for the UML meta-model. 
 
-![Satisfiable constraint](../images/constraint_sat.png "Satisfiable constraint") 
+![Satisfiable constraint](https://github.com/jesusc/anatlyzer/blob/master/doc/anatlyzer.doc.files/images/constraint_sat.png "Satisfiable constraint") 
 
 The system is extensible to allow several constraint languages, but the default language is the OCL variant
 implemented by ATL. As an example, the following constraint requires a model with at least three packages
