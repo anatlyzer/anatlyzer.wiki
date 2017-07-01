@@ -79,7 +79,7 @@ of elements that a reference need to have. The syntax is:
 
 First, we define a meta-model with the abstract syntax of the language.
 
-![Simple constraint language](../images/sconstraint_metamodel.png "Simple constraint language") 
+![Simple constraint language](https://github.com/jesusc/anatlyzer/blob/master/doc/anatlyzer.doc.files/images/sconstraint_metamodel.png "Simple constraint language") 
 
 Next, we can define a parser to convert a piece of text into an abstract
 syntax tree (a model conforming to the meta-model). A simple parser for this
@@ -264,5 +264,5 @@ The following is an example of the simple constraint language integrated in the
 evaluation dialog.
 
 
-![Satisfiable constraint](../images/classes_sat.png "Satisfiable constraint") 
+![Satisfiable constraint](https://github.com/jesusc/anatlyzer/blob/master/doc/anatlyzer.doc.files/images/classes_sat.png "Satisfiable constraint") 
 
