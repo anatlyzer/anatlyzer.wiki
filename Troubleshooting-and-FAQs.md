@@ -1,6 +1,6 @@
 # Troubleshooting and FAQs
 
-## No errors are shown reported
+## No errors are shown in the editor and the Analysis view is empty
 
 Open an ATL file and press the reload button in the Analysis view (or CTRL+ALT+R). You should at 
 least see in the Analysis view the "Batch analysis" category. If the Analysis view remains empty
